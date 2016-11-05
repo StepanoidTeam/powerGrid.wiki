@@ -1,0 +1,33 @@
+
+++
+sample:
+[allowedPhases="StationAuc"]
+StationAucPhaseController
+[allowedPhases="ResourceBuying"]
+ResourceByingPhaseController
+
+[allowedPhases="*"]
+ChatController //dostupen vsegda
+- SendMessage()
+
+[allowedPhases="*"]
+TransferResourcesBetweenStations //доступен всегда
+//можно перемещать ресы меж своими станциями
+- transferResources(from, to, [{type, count},...])
+
+2. stations buying
+- selectStation() /auc/selectStation
+- passCurrentTrade() /auc/trade/pass
+- raiseBid()  /auc/trade/raise
+- DeleteStation() //удалить лишнюю станцию при покупке новой
+- Done()  /auc/leave?
+3. Resource buying
+- buyResources({coal: 4, wood: 4, stone: 2})
+- Done()//leave Market
+4. Building Towns
+- buyTown(townId) //getMap returns all calculated prices each time
+- Done() /building/end
+5. Bureaucracy // очередность не важна (как в чате)?
+- SelectStationsToBurn([stationId,])
+- Done() //чтобы топить по-чуть-чуть
+++
