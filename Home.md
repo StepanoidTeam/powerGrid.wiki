@@ -9,12 +9,12 @@ recent discussion:
 how to start?
 - when all ready
 a. leader can press start button
-b. autostart timeout (client-side)
+b. autostart timeout⏱(client-side)
 c. leader starts then timeout starts
-- if anybody cancels ready state - timeout cancels and start button disables
+- if anybody cancels ready state - timeout⏱ cancels and start button disables
 
 leader 👑 indicator - crown (instead of thumbs 👍?)
-leader has readonly,true, he can't set ready to false
+leader has readonly, true, he can't set ready to false
 
 
 
