@@ -1,3 +1,19 @@
 Welcome to the powerGrid wiki!
 
-here will be links to other pages
+-----
+recent discussion:
+
+- max players - 6?
+- min players? 2
+
+how to start?
+- when all ready
+a. leader can press start button
+b. autostart timeout (client-side)
+c. leader starts then timeout starts
+- if anybody cancels ready state - timeout cancels and start button disables
+
+leader 👑 indicator - crown (instead of thumbs 👍?)
+
+
+
