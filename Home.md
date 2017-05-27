@@ -1,8 +1,11 @@
 # Welcome to the powerGrid wiki!
 -----
 WEB - PowerGrid board game app http://pg-web2.azurewebsites.net/
+
 SWAGGER API - http://pg-api.azurewebsites.net/api/help/index.html#/
+
 правила, и фоточки https://goo.gl/photos/eCdV768xyR721WLf9
+
 -----
 ## recent discussion:
 
