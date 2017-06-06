@@ -9,8 +9,8 @@ SWAGGER API - http://pg-api.azurewebsites.net/api/help/index.html#/
 -----
 ## recent discussion:
 
-- max players - 6?
-- min players? 2
+- max players - 6-10?
+- min players? 2-1? bots?
 
 ## how to start?
 ### when all ready
@@ -21,8 +21,7 @@ SWAGGER API - http://pg-api.azurewebsites.net/api/help/index.html#/
 
 if anybody cancels ready state - timeout⏱ cancels and start button disables
 
-leader 👑 indicator - crown (instead of thumbs 👍?)
-leader has readonly, true, he can't set ready to false
+leader 👑 indicator - crown (instead of face)?
 
 
 
